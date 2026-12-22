@@ -55,5 +55,5 @@ python3 -m unittest discover tests
 ---
 
 ### Credit where Credit is Due:
-The code for this application was developed with [Google Antigravity](http://antigravity.google/).  _Thank you!_
+The code for this application was developed with [Google Antigravity](https://antigravity.google/).  _Thank you!_
 
